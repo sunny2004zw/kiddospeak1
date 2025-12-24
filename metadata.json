@@ -1,0 +1,8 @@
+
+{
+  "name": "KiddoSpeak: Fun English Follow-Along",
+  "description": "A delightful, cartoon-styled English learning app for kids that breaks down documents into sentences, provides high-quality human-like speech, and shows translations for easy learning.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
